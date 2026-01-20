@@ -2,6 +2,10 @@
 
 A simple job listings app built with React, Vite, React Router, Tailwind CSS, and a mock REST API powered by `json-server`.
 
+!DEMO:
+
+https://github.com/user-attachments/assets/ffff1691-add7-44bb-821a-c71f44fc9426
+
 ## Prerequisites
 
 - Node.js 18+ (recommended) and npm
